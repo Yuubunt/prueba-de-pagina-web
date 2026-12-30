@@ -17,9 +17,6 @@
         activeModal = modal;
         modal.classList.add('is-open');
         document.body.classList.add('modal-open');
-
-        const closeBtn = modal.querySelector('.modal-cerrar');
-        if (closeBtn) closeBtn.focus();
     }
 
     function closeModal() {
@@ -34,21 +31,6 @@
         }
     }
 
-    function navigateModal(direction) {
-        if (!activeModal) return;
-        const currentCard = activeModal.closest('.juego-card');
-        const index = cards.indexOf(currentCard);
-        if (index === -1) return;
-
-        const nextCard = cards[(index + direction + cards.length) % cards.length];
-        const nextBtn = nextCard.querySelector('.card-trigger');
-        const nextModalId = nextBtn && nextBtn.dataset.modal;
-        if (nextModalId) {
-            openModal(nextModalId, nextBtn);
-        }
-    }
-
-    // Abrir modales desde las tarjetas (sin onclick inline)
     cards.forEach((card) => {
         const trigger = card.querySelector('.card-trigger');
         if (!trigger) return;
@@ -59,31 +41,20 @@
         });
     });
 
-    // Cerrar con botón ×, clic en fondo oscuro y navegar con Anterior / Siguiente
+    // Cerrar al hacer clic fuera del recuadro del modal
     modals.forEach((modal) => {
         modal.addEventListener('click', (event) => {
             if (event.target === modal) {
                 closeModal();
             }
         });
-
-        const closeBtn = modal.querySelector('.modal-cerrar');
-        if (closeBtn) {
-            closeBtn.addEventListener('click', closeModal);
-        }
-
-        const prevBtn = modal.querySelector('[data-nav="prev"]');
-        const nextBtn = modal.querySelector('[data-nav="next"]');
-        if (prevBtn) prevBtn.addEventListener('click', () => navigateModal(-1));
-        if (nextBtn) nextBtn.addEventListener('click', () => navigateModal(1));
     });
 
-    // Atajos de teclado: Esc, ← y →
+    // Cerrar con la tecla Esc
     document.addEventListener('keydown', (event) => {
-        if (!activeModal) return;
-        if (event.key === 'Escape') closeModal();
-        if (event.key === 'ArrowLeft') navigateModal(-1);
-        if (event.key === 'ArrowRight') navigateModal(1);
+        if (event.key === 'Escape' && activeModal) {
+            closeModal();
+        }
     });
 
     // Respaldo visual si alguna imagen de img/ no carga
