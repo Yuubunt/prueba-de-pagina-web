@@ -3,59 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Selección personal de 36 videojuegos recomendados por su diseño, historia, gráficos y personajes.">
-    <title>Recomendaciones de Videojuegos</title>
+    <meta name="description" content="Recomendaciones de videojuegos por su diseño, historia, gráficos y personajes.">
+    <title>Game Recommendations</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header class="site-header">
-        <div class="header-top">
-            <div>
-                <p class="eyebrow">Colección personal &middot; 36 títulos</p>
-                <h1>Game Recommendations</h1>
-                <p class="header-subtitle">Juegos que recomiendo por su diseño, gráficos, historia y personajes, y por todas las horas de diversión que me dieron. Dales una oportunidad a cualquiera de ellos.</p>
-            </div>
-            <div class="header-actions">
-                <button type="button" id="random-game-btn" class="btn-control btn-control--primary">Juego aleatorio</button>
-                <button type="button" id="theme-toggle" class="btn-control" aria-pressed="false">☾ Oscuro</button>
-            </div>
-        </div>
+        <h1>Game Recommendations</h1>
+        <p class="header-subtitle">Juegos que recomiendo por su diseño, gráficos, historia y personajes, y por todas las horas de diversión que me dieron. Dales una oportunidad a cualquiera de ellos.</p>
     </header>
 
-    <section class="toolbar" aria-label="Búsqueda y filtros">
-        <div class="toolbar-row">
-            <div class="search-wrap">
-                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                </svg>
-                <input type="search" id="search-input" class="search-input" placeholder="Buscar juego o género..." aria-label="Buscar juego o género">
-            </div>
-            <p id="games-counter" class="counter">36 juegos</p>
-        </div>
-        <div class="filters" role="group" aria-label="Filtrar por género">
-                <button type="button" class="filter-chip is-active" data-filter="todos">Todos (36)</button>
-                <button type="button" class="filter-chip" data-filter="acción">Acción</button>
-                <button type="button" class="filter-chip" data-filter="historia">Historia</button>
-                <button type="button" class="filter-chip" data-filter="terror">Terror</button>
-                <button type="button" class="filter-chip" data-filter="supervivencia">Supervivencia</button>
-                <button type="button" class="filter-chip" data-filter="cooperativo">Cooperativo</button>
-                <button type="button" class="filter-chip" data-filter="estrategia">Estrategia</button>
-                <button type="button" class="filter-chip" data-filter="rpg">RPG</button>
-        </div>
-    </section>
-
     <main class="container">
-        <article class="juego-card" data-title="Until Then" data-genre="historia">
+        <article class="juego-card">
             <button type="button" id="btn-a" class="card-trigger" data-modal="modal-a" aria-haspopup="dialog" aria-controls="modal-a">
                 <div class="card-media" data-fallback="Until Then">
                     <img src="img/a.png" alt="Portada de Until Then" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#01</span>
-                        <span class="card-genre">Historia</span>
-                    </div>
                     <h2 class="card-title">Until Then</h2>
                 </div>
             </button>
@@ -68,31 +32,25 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#01 &middot; Historia</p>
                             <h3 id="title-a">Until Then</h3>
-                        <p>Es una historia en la cual la vas a jugar a tu parecer, vas a decidir lo que te parezca en ese momento.<br>
-                        Llegara un momento en el cual vas a pensar("Estuvo bien que haya decidido esto"), te vas a cuestionar, vas a tener que darte cuenta que no sabes todo lo que pasa, ni tampoco como tus acciones afectan a los demas.<br>
-                        Pero no te preocupes,<b>The World Hasn't Ended Yet</b></p>
+                            <p>Es una historia en la cual la vas a jugar a tu parecer, vas a decidir lo que te parezca en ese momento.<br>
+                            Llegara un momento en el cual vas a pensar("Estuvo bien que haya decidido esto"), te vas a cuestionar, vas a tener que darte cuenta que no sabes todo lo que pasa, ni tampoco como tus acciones afectan a los demas.<br>
+                            Pero no te preocupes,<b>The World Hasn't Ended Yet</b></p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Kingdom Hearts III" data-genre="acción">
+        <article class="juego-card">
             <button type="button" id="btn-b" class="card-trigger" data-modal="modal-b" aria-haspopup="dialog" aria-controls="modal-b">
                 <div class="card-media" data-fallback="Kingdom Hearts III">
                     <img src="img/b.png" alt="Portada de Kingdom Hearts III" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#02</span>
-                        <span class="card-genre">Acción</span>
-                    </div>
                     <h2 class="card-title">Kingdom Hearts III</h2>
                 </div>
             </button>
@@ -105,32 +63,26 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#02 &middot; Acción</p>
                             <h3 id="title-b">Kingdom Hearts III</h3>
-                        <p>Vas a empezar a jugar dos horas despues de que abriste el juego debido a las animaciones(Cero quejas), cuando realmente empieza el juego es un hack and slash pero con personajes de disney, es una locura tener a Goofy y Donald al lado tuyo y hablandote.<br>
-                        Pasas a otro mundo, descubres nuevas espadas y nuevos combos, cada vez haces mejores combos.<br>
-                        Una vez que llegas al mundo de Piratas de Caribe te das cuenta que es un juego demasiado lindo por todo, tiene muy buenas animaciones y los mundos todo tipo de detalle.<br>
-                        Cada vez que pasas de mundos es una experiencia nueva,(Igual preparate para perder un control)</p>
+                            <p>Vas a empezar a jugar dos horas despues de que abriste el juego debido a las animaciones(Cero quejas), cuando realmente empieza el juego es un hack and slash pero con personajes de disney, es una locura tener a Goofy y Donald al lado tuyo y hablandote.<br>
+                            Pasas a otro mundo, descubres nuevas espadas y nuevos combos, cada vez haces mejores combos.<br>
+                            Una vez que llegas al mundo de Piratas de Caribe te das cuenta que es un juego demasiado lindo por todo, tiene muy buenas animaciones y los mundos todo tipo de detalle.<br>
+                            Cada vez que pasas de mundos es una experiencia nueva,(Igual preparate para perder un control)</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Age of Empires II" data-genre="estrategia">
+        <article class="juego-card">
             <button type="button" id="btn-c" class="card-trigger" data-modal="modal-c" aria-haspopup="dialog" aria-controls="modal-c">
                 <div class="card-media" data-fallback="Age of Empires II">
                     <img src="img/c.jpg" alt="Portada de Age of Empires II" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#03</span>
-                        <span class="card-genre">Estrategia</span>
-                    </div>
                     <h2 class="card-title">Age of Empires II</h2>
                 </div>
             </button>
@@ -143,33 +95,27 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#03 &middot; Estrategia</p>
                             <h3 id="title-c">Age of Empires II</h3>
-                        <p>Apareces, creas cincuenta granjas, dos minas y un aserradero, mandas 100 aldeanos repartidos entre todos los trabajos.<br>
-                        Aparece un caballo de color distinto, asesina uno de tus aldeanos.<br>
-                        Ascendés hasta la era de los Castillos, preparas 50 catapultas ,50 guerreros, 200 mosqueteros y 300 caballos.<br>
-                        Procedes a empezar una guerra mundial contra todos, cerras todas sus formas de ingresos sin alianzas y los dominas en recursos atacando sus minas, le armas una muralla de piedra y preparas una defensa.<br>
-                        A todo esto nadie se esperaba, que en tu base estuvieras preparando una mega incursion</p>
+                            <p>Apareces, creas cincuenta granjas, dos minas y un aserradero, mandas 100 aldeanos repartidos entre todos los trabajos.<br>
+                            Aparece un caballo de color distinto, asesina uno de tus aldeanos.<br>
+                            Ascendés hasta la era de los Castillos, preparas 50 catapultas ,50 guerreros, 200 mosqueteros y 300 caballos.<br>
+                            Procedes a empezar una guerra mundial contra todos, cerras todas sus formas de ingresos sin alianzas y los dominas en recursos atacando sus minas, le armas una muralla de piedra y preparas una defensa.<br>
+                            A todo esto nadie se esperaba, que en tu base estuvieras preparando una mega incursion</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Dispatch" data-genre="historia">
+        <article class="juego-card">
             <button type="button" id="btn-d" class="card-trigger" data-modal="modal-d" aria-haspopup="dialog" aria-controls="modal-d">
                 <div class="card-media" data-fallback="Dispatch">
                     <img src="img/d.png" alt="Portada de Dispatch" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#04</span>
-                        <span class="card-genre">Historia</span>
-                    </div>
                     <h2 class="card-title">Dispatch</h2>
                 </div>
             </button>
@@ -182,30 +128,24 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#04 &middot; Historia</p>
                             <h3 id="title-d">Dispatch</h3>
-                        <p>Es una buena historia la que te cuentan, mas el agregado de las decisiones que tomas en el camino, decidiendo vos que haces.<br>
-                        Tiene una buena mecanica que con el tiempo si tomaste tal decision te lo van a hacer saber con el tiempo.</p>
+                            <p>Es una buena historia la que te cuentan, mas el agregado de las decisiones que tomas en el camino, decidiendo vos que haces.<br>
+                            Tiene una buena mecanica que con el tiempo si tomaste tal decision te lo van a hacer saber con el tiempo.</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Ancient Wars: Sparta" data-genre="estrategia">
+        <article class="juego-card">
             <button type="button" id="btn-e" class="card-trigger" data-modal="modal-e" aria-haspopup="dialog" aria-controls="modal-e">
                 <div class="card-media" data-fallback="Ancient Wars: Sparta">
                     <img src="img/e.png" alt="Portada de Ancient Wars: Sparta" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#05</span>
-                        <span class="card-genre">Estrategia</span>
-                    </div>
                     <h2 class="card-title">Ancient Wars: Sparta</h2>
                 </div>
             </button>
@@ -218,29 +158,23 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#05 &middot; Estrategia</p>
                             <h3 id="title-e">Ancient Wars: Sparta</h3>
-                        <p>Masacaras a media Roma, derribas estatuas gigantes, pones el pecho contra todos a lo discapacitado mental peleas contra todo lo que te venga.</p>
+                            <p>Masacaras a media Roma, derribas estatuas gigantes, pones el pecho contra todos a lo discapacitado mental peleas contra todo lo que te venga.</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Battlefield 2" data-genre="acción">
+        <article class="juego-card">
             <button type="button" id="btn-h" class="card-trigger" data-modal="modal-h" aria-haspopup="dialog" aria-controls="modal-h">
                 <div class="card-media" data-fallback="Battlefield 2">
                     <img src="img/h.png" alt="Portada de Battlefield 2" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#06</span>
-                        <span class="card-genre">Acción</span>
-                    </div>
                     <h2 class="card-title">Battlefield 2</h2>
                 </div>
             </button>
@@ -253,30 +187,24 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#06 &middot; Acción</p>
                             <h3 id="title-h">Battlefield 2</h3>
-                        <p>Cuando se da el caso que encontras una lobby, y empieza la captura de puntos, parece como si estuvieras en mitad de Siria, saltan tiros por todos lados, te revientan granadas en los pies, aparece un tanque cuando menos te lo esperas.<br>
-                        Y llegado el caso que te tumbaran, aparece alguien entre mitad de los tiros y el humo (Un medico), te salva, estas a punto de darle las gracias y es bombardeado por un tanque.</p>
+                            <p>Cuando se da el caso que encontras una lobby, y empieza la captura de puntos, parece como si estuvieras en mitad de Siria, saltan tiros por todos lados, te revientan granadas en los pies, aparece un tanque cuando menos te lo esperas.<br>
+                            Y llegado el caso que te tumbaran, aparece alguien entre mitad de los tiros y el humo (Un medico), te salva, estas a punto de darle las gracias y es bombardeado por un tanque.</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Payday 2" data-genre="cooperativo">
+        <article class="juego-card">
             <button type="button" id="btn-banco" class="card-trigger" data-modal="modal-banco" aria-haspopup="dialog" aria-controls="modal-banco">
                 <div class="card-media" data-fallback="Payday 2">
                     <img src="img/banco.png" alt="Portada de Payday 2" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#07</span>
-                        <span class="card-genre">Cooperativo</span>
-                    </div>
                     <h2 class="card-title">Payday 2</h2>
                 </div>
             </button>
@@ -289,30 +217,24 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#07 &middot; Cooperativo</p>
                             <h3 id="title-banco">Payday 2</h3>
-                        <p>Es una adiccion hacer un robo en sigilo, lo practicas, todos los intentos anteriores para que llegue ese momento en que se alinean todos los astros, todas las cosas salen, y se encuentran perfectas.<br>
-                        Te escapas y suena uno de los mejores Soundtracks que hay para darte ese éxtasis de hacerlo perfecto</p>
+                            <p>Es una adiccion hacer un robo en sigilo, lo practicas, todos los intentos anteriores para que llegue ese momento en que se alinean todos los astros, todas las cosas salen, y se encuentran perfectas.<br>
+                            Te escapas y suena uno de los mejores Soundtracks que hay para darte ese éxtasis de hacerlo perfecto</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Project Winter" data-genre="cooperativo">
+        <article class="juego-card">
             <button type="button" id="btn-cague" class="card-trigger" data-modal="modal-cague" aria-haspopup="dialog" aria-controls="modal-cague">
                 <div class="card-media" data-fallback="Project Winter">
                     <img src="img/cague.png" alt="Portada de Project Winter" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#08</span>
-                        <span class="card-genre">Cooperativo</span>
-                    </div>
                     <h2 class="card-title">Project Winter</h2>
                 </div>
             </button>
@@ -325,31 +247,25 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#08 &middot; Cooperativo</p>
                             <h3 id="title-cague">Project Winter</h3>
-                        <p>Te toco ser asesino, planeas un asesinato junto a tu complice, aparece un gordo barbon con una escopeta y se asusta de todos excepto de vos<br>
-                        Te volves su amigo, lo invitas a que entre a un lugar en mitad de la nieve contigo , y no lo asesinas porque te cae bien.<br>
-                        Lo ayudas a completar las misiones y cuando esta justo apunto de salvarse , lo traicionas a sangre fria junto con tu complice</p>
+                            <p>Te toco ser asesino, planeas un asesinato junto a tu complice, aparece un gordo barbon con una escopeta y se asusta de todos excepto de vos<br>
+                            Te volves su amigo, lo invitas a que entre a un lugar en mitad de la nieve contigo , y no lo asesinas porque te cae bien.<br>
+                            Lo ayudas a completar las misiones y cuando esta justo apunto de salvarse , lo traicionas a sangre fria junto con tu complice</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="DayZ" data-genre="supervivencia">
+        <article class="juego-card">
             <button type="button" id="btn-correr" class="card-trigger" data-modal="modal-correr" aria-haspopup="dialog" aria-controls="modal-correr">
                 <div class="card-media" data-fallback="DayZ">
                     <img src="img/correr.png" alt="Portada de DayZ" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#09</span>
-                        <span class="card-genre">Supervivencia</span>
-                    </div>
                     <h2 class="card-title">DayZ</h2>
                 </div>
             </button>
@@ -362,32 +278,26 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#09 &middot; Supervivencia</p>
                             <h3 id="title-correr">DayZ</h3>
-                        <p>Apareces en una ciudad con todo en Ruso, no entendes nada y no pienses que vayas a entender algo<br>
-                        Despues de pasar horas recorriendo medio mapa te aparece una pantalla en negro que dice "Moriste" ,haces respawn.<br>
-                        Aprendiste Ruso magicamente sabes que te encontras en Kamishovo, asesinas a media poblacion sin tener compasión con nadie para ir hacia el Norte</p>
-                        <p>Psdt - El hambre comienza aparecer, junto con las risas de las personas que has ingerido</p>
+                            <p>Apareces en una ciudad con todo en Ruso, no entendes nada y no pienses que vayas a entender algo<br>
+                            Despues de pasar horas recorriendo medio mapa te aparece una pantalla en negro que dice "Moriste" ,haces respawn.<br>
+                            Aprendiste Ruso magicamente sabes que te encontras en Kamishovo, asesinas a media poblacion sin tener compasión con nadie para ir hacia el Norte</p>
+                            <p>Psdt - El hambre comienza aparecer, junto con las risas de las personas que has ingerido</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Cuphead" data-genre="acción">
+        <article class="juego-card">
             <button type="button" id="btn-cum" class="card-trigger" data-modal="modal-cum" aria-haspopup="dialog" aria-controls="modal-cum">
                 <div class="card-media" data-fallback="Cuphead">
                     <img src="img/cumhead.png" alt="Portada de Cuphead" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#10</span>
-                        <span class="card-genre">Acción</span>
-                    </div>
                     <h2 class="card-title">Cuphead</h2>
                 </div>
             </button>
@@ -400,30 +310,24 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#10 &middot; Acción</p>
                             <h3 id="title-cum">Cuphead</h3>
-                        <p>Es interesante jugarlo con alguien, a veces se vuelve medio estresante por el hecho de que es complicado, pero en cada intento avanzas hasta llegar a un punto mas lejos.<br>
-                        Llegado al caso de que ya te aprendiste el patron, tenes la posibilidad de tener una buena run, es tan satisfactorio ganarle al boss de re mil mierda que te hizo quemar con quien lo estabas jugando</p>
+                            <p>Es interesante jugarlo con alguien, a veces se vuelve medio estresante por el hecho de que es complicado, pero en cada intento avanzas hasta llegar a un punto mas lejos.<br>
+                            Llegado al caso de que ya te aprendiste el patron, tenes la posibilidad de tener una buena run, es tan satisfactorio ganarle al boss de re mil mierda que te hizo quemar con quien lo estabas jugando</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="The Walking Dead" data-genre="historia">
+        <article class="juego-card">
             <button type="button" id="btn-dead" class="card-trigger" data-modal="modal-dead" aria-haspopup="dialog" aria-controls="modal-dead">
                 <div class="card-media" data-fallback="The Walking Dead">
                     <img src="img/dead.png" alt="Portada de The Walking Dead" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#11</span>
-                        <span class="card-genre">Historia</span>
-                    </div>
                     <h2 class="card-title">The Walking Dead</h2>
                 </div>
             </button>
@@ -436,29 +340,23 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#11 &middot; Historia</p>
                             <h3 id="title-dead">The Walking Dead</h3>
-                        <p>Es una historia linda, desde que te presentan a Lee adentro del vehiculo de policia, y conoces a Clementine poco despues.</p>
+                            <p>Es una historia linda, desde que te presentan a Lee adentro del vehiculo de policia, y conoces a Clementine poco despues.</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Until Dawn" data-genre="terror">
+        <article class="juego-card">
             <button type="button" id="btn-dos" class="card-trigger" data-modal="modal-dos" aria-haspopup="dialog" aria-controls="modal-dos">
                 <div class="card-media" data-fallback="Until Dawn">
                     <img src="img/dos.png" alt="Portada de Until Dawn" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#12</span>
-                        <span class="card-genre">Terror</span>
-                    </div>
                     <h2 class="card-title">Until Dawn</h2>
                 </div>
             </button>
@@ -471,29 +369,23 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#12 &middot; Terror</p>
                             <h3 id="title-dos">Until Dawn</h3>
-                        <p>Verlo y Jugarlo son dos cosas distintas, desde el punto de vista cuando lo jugas, se hace mucho mas tenso todo, aunque puede ser que te acuerdas las decisiones y hagas como un poco de trampa, te sigue generando ese miedo que alguna vez viste por YT</p>
+                            <p>Verlo y Jugarlo son dos cosas distintas, desde el punto de vista cuando lo jugas, se hace mucho mas tenso todo, aunque puede ser que te acuerdas las decisiones y hagas como un poco de trampa, te sigue generando ese miedo que alguna vez viste por YT</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="The Devil in Me" data-genre="terror">
+        <article class="juego-card">
             <button type="button" id="btn-exp" class="card-trigger" data-modal="modal-exp" aria-haspopup="dialog" aria-controls="modal-exp">
                 <div class="card-media" data-fallback="The Devil in Me">
                     <img src="img/experiencia.png" alt="Portada de The Devil in Me" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#13</span>
-                        <span class="card-genre">Terror</span>
-                    </div>
                     <h2 class="card-title">The Devil in Me</h2>
                 </div>
             </button>
@@ -506,31 +398,25 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#13 &middot; Terror</p>
                             <h3 id="title-exp">The Devil in Me</h3>
-                        <p>Es una experiencia de una noche y nunca mas, cuando te toca estar solo sin tu amigo, estas todo momento pensando que te esta observando alguien, y llegado la parte de los maniquis pasas mucho miedo porque no sabes si en verdad se estan moviendo o sos vos que estas asustado.<br>
-                        Las decisiones a veces pueden ser medias curiosas como las desarrollan pero no lo hace tan malo.</p>
-                        <p>PSDT - Nunca te descuides de los Quick Time Events</p>
+                            <p>Es una experiencia de una noche y nunca mas, cuando te toca estar solo sin tu amigo, estas todo momento pensando que te esta observando alguien, y llegado la parte de los maniquis pasas mucho miedo porque no sabes si en verdad se estan moviendo o sos vos que estas asustado.<br>
+                            Las decisiones a veces pueden ser medias curiosas como las desarrollan pero no lo hace tan malo.</p>
+                            <p>PSDT - Nunca te descuides de los Quick Time Events</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Ghost of Tsushima" data-genre="acción">
+        <article class="juego-card">
             <button type="button" id="btn-g" class="card-trigger" data-modal="modal-g" aria-haspopup="dialog" aria-controls="modal-g">
                 <div class="card-media" data-fallback="Ghost of Tsushima">
                     <img src="img/g.png" alt="Portada de Ghost of Tsushima" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#14</span>
-                        <span class="card-genre">Acción</span>
-                    </div>
                     <h2 class="card-title">Ghost of Tsushima</h2>
                 </div>
             </button>
@@ -543,32 +429,26 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#14 &middot; Acción</p>
                             <h3 id="title-g">Ghost of Tsushima</h3>
-                        <p>Lo podes jugar de dos maneras, sigilo o 1vs1 y me los cojo a todos.<br>
-                        Si jugas en sigilo, tenes que pensar estrategias y aprender a jugar con todas las herramientas.<br>
-                        Si jugas en 1vs1 sentis que sos David vs Goliath la mayoria del tiempo contra todos</p>
-                        <p>Despues en la parte visual y detalles, vale la pena mas recorrer las praderas y las llanuras que ir a la mision</p>
+                            <p>Lo podes jugar de dos maneras, sigilo o 1vs1 y me los cojo a todos.<br>
+                            Si jugas en sigilo, tenes que pensar estrategias y aprender a jugar con todas las herramientas.<br>
+                            Si jugas en 1vs1 sentis que sos David vs Goliath la mayoria del tiempo contra todos</p>
+                            <p>Despues en la parte visual y detalles, vale la pena mas recorrer las praderas y las llanuras que ir a la mision</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Halo 4" data-genre="acción">
+        <article class="juego-card">
             <button type="button" id="btn-halo" class="card-trigger" data-modal="modal-halo" aria-haspopup="dialog" aria-controls="modal-halo">
                 <div class="card-media" data-fallback="Halo 4">
                     <img src="img/halo.jpg" alt="Portada de Halo 4" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#15</span>
-                        <span class="card-genre">Acción</span>
-                    </div>
                     <h2 class="card-title">Halo 4</h2>
                 </div>
             </button>
@@ -581,29 +461,23 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#15 &middot; Acción</p>
                             <h3 id="title-halo">Halo 4</h3>
-                        <p>Es un juego entretenido por la variedad de armas y enemigos, a veces se hace medio tedioso limpiar las oleadas pero cuando descubris los vehiculos es una experiencia.</p>
+                            <p>Es un juego entretenido por la variedad de armas y enemigos, a veces se hace medio tedioso limpiar las oleadas pero cuando descubris los vehiculos es una experiencia.</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="First Class Trouble" data-genre="cooperativo">
+        <article class="juego-card">
             <button type="button" id="btn-hdfp" class="card-trigger" data-modal="modal-hdfp" aria-haspopup="dialog" aria-controls="modal-hdfp">
                 <div class="card-media" data-fallback="First Class Trouble">
                     <img src="img/HDFP.png" alt="Portada de First Class Trouble" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#16</span>
-                        <span class="card-genre">Cooperativo</span>
-                    </div>
                     <h2 class="card-title">First Class Trouble</h2>
                 </div>
             </button>
@@ -616,33 +490,27 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#16 &middot; Cooperativo</p>
                             <h3 id="title-hdfp">First Class Trouble</h3>
-                        <p>Creas una lobby, empiezas a jugar, encuentras llaves que necesitas para pasar de nivel<br>
-                        conversas con los que te encontraste, (Pasan de Nivel), todos discuten para sacar al Androide (No sacan a nadie)<br>
-                        estas en el siguiente nivel se te acerca alguien y comienza a ganar tu confianza aunque desconfies igualmente te alegra no estar solo <br>
-                        Ves como matan a alguien enfrente tuyo y junto a tu amigo, se complementan para matar al (Androide)</p>
-                        <p>Mataron a toda la tripulacion y ganaron (Los dos eran humanos por suerte)</p>
+                            <p>Creas una lobby, empiezas a jugar, encuentras llaves que necesitas para pasar de nivel<br>
+                            conversas con los que te encontraste, (Pasan de Nivel), todos discuten para sacar al Androide (No sacan a nadie)<br>
+                            estas en el siguiente nivel se te acerca alguien y comienza a ganar tu confianza aunque desconfies igualmente te alegra no estar solo <br>
+                            Ves como matan a alguien enfrente tuyo y junto a tu amigo, se complementan para matar al (Androide)</p>
+                            <p>Mataron a toda la tripulacion y ganaron (Los dos eran humanos por suerte)</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Prototype" data-genre="acción">
+        <article class="juego-card">
             <button type="button" id="btn-i" class="card-trigger" data-modal="modal-i" aria-haspopup="dialog" aria-controls="modal-i">
                 <div class="card-media" data-fallback="Prototype">
                     <img src="img/i.png" alt="Portada de Prototype" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#17</span>
-                        <span class="card-genre">Acción</span>
-                    </div>
                     <h2 class="card-title">Prototype</h2>
                 </div>
             </button>
@@ -655,29 +523,23 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#17 &middot; Acción</p>
                             <h3 id="title-i">Prototype</h3>
-                        <p>Predecesor del Infamous Second Son, apareces te dan una habilidad y empeza como maniatico hacer lo que tengas ganas, con el tiempo vas consiguiendo mas y mas habilidades para hacer mas estragos.</p>
+                            <p>Predecesor del Infamous Second Son, apareces te dan una habilidad y empeza como maniatico hacer lo que tengas ganas, con el tiempo vas consiguiendo mas y mas habilidades para hacer mas estragos.</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Cyberpunk 2077" data-genre="acción">
+        <article class="juego-card">
             <button type="button" id="btn-j" class="card-trigger" data-modal="modal-j" aria-haspopup="dialog" aria-controls="modal-j">
                 <div class="card-media" data-fallback="Cyberpunk 2077">
                     <img src="img/j.png" alt="Portada de Cyberpunk 2077" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#18</span>
-                        <span class="card-genre">Acción</span>
-                    </div>
                     <h2 class="card-title">Cyberpunk 2077</h2>
                 </div>
             </button>
@@ -690,30 +552,24 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#18 &middot; Acción</p>
                             <h3 id="title-j">Cyberpunk 2077</h3>
-                        <p>Tiene mucho odio este juego pero al final, despues de quinientas actualizaciones es mas jugable, se hace muy entretenido al tener las mejoras y tambien le agrega un detallazo haber visto el anime de Cyberpunk.<br>
-                        La historia es corta pero cuando te toca manejar hasta un lugar y estas con la radio con un temon es un puntazo</p>
+                            <p>Tiene mucho odio este juego pero al final, despues de quinientas actualizaciones es mas jugable, se hace muy entretenido al tener las mejoras y tambien le agrega un detallazo haber visto el anime de Cyberpunk.<br>
+                            La historia es corta pero cuando te toca manejar hasta un lugar y estas con la radio con un temon es un puntazo</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="South Park: The Stick of Truth" data-genre="rpg">
+        <article class="juego-card">
             <button type="button" id="btn-k" class="card-trigger" data-modal="modal-k" aria-haspopup="dialog" aria-controls="modal-k">
                 <div class="card-media" data-fallback="South Park: The Stick of Truth">
                     <img src="img/k.png" alt="Portada de South Park: The Stick of Truth" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#19</span>
-                        <span class="card-genre">RPG</span>
-                    </div>
                     <h2 class="card-title">South Park: The Stick of Truth</h2>
                 </div>
             </button>
@@ -726,29 +582,23 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#19 &middot; RPG</p>
                             <h3 id="title-k">South Park: The Stick of Truth</h3>
-                        <p>Que decir</p>
+                            <p>Que decir</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="High on Life" data-genre="acción">
+        <article class="juego-card">
             <button type="button" id="btn-l" class="card-trigger" data-modal="modal-l" aria-haspopup="dialog" aria-controls="modal-l">
                 <div class="card-media" data-fallback="High on Life">
                     <img src="img/l.png" alt="Portada de High on Life" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#20</span>
-                        <span class="card-genre">Acción</span>
-                    </div>
                     <h2 class="card-title">High on Life</h2>
                 </div>
             </button>
@@ -761,29 +611,23 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#20 &middot; Acción</p>
                             <h3 id="title-l">High on Life</h3>
-                        <p>Vivis la experiencia de estar junto a un comediante, el arma te va a cuestionar todo lo que haces, te va a tirar dialogos para que te diviertas, y no vayas a matar a un nene porque el arma te va hacer cuestionar tu moralidad</p>
+                            <p>Vivis la experiencia de estar junto a un comediante, el arma te va a cuestionar todo lo que haces, te va a tirar dialogos para que te diviertas, y no vayas a matar a un nene porque el arma te va hacer cuestionar tu moralidad</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Lethal Company" data-genre="cooperativo">
+        <article class="juego-card">
             <button type="button" id="btn-mejor" class="card-trigger" data-modal="modal-mejor" aria-haspopup="dialog" aria-controls="modal-mejor">
                 <div class="card-media" data-fallback="Lethal Company">
                     <img src="img/lamejor.png" alt="Portada de Lethal Company" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#21</span>
-                        <span class="card-genre">Cooperativo</span>
-                    </div>
                     <h2 class="card-title">Lethal Company</h2>
                 </div>
             </button>
@@ -796,32 +640,26 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#21 &middot; Cooperativo</p>
                             <h3 id="title-mejor">Lethal Company</h3>
-                        <p>Uno de los primeros juegos en crear el genero para generar risas entre amigos conjunto al terror<br>
-                        La primera vez que lo jugas te genera una sensacion de miedo cualquier cosa,cada sonido te perturba<br>
-                        luego de un par de dias jugado , ya no es tan innovador hasta que metes mods</p>
-                        <p>Posdata - Con mods , te desquicias por las cosas que te pueden pasar como ver un sordo le hable a un mudo y se entiendan</p>
+                            <p>Uno de los primeros juegos en crear el genero para generar risas entre amigos conjunto al terror<br>
+                            La primera vez que lo jugas te genera una sensacion de miedo cualquier cosa,cada sonido te perturba<br>
+                            luego de un par de dias jugado , ya no es tan innovador hasta que metes mods</p>
+                            <p>Posdata - Con mods , te desquicias por las cosas que te pueden pasar como ver un sordo le hable a un mudo y se entiendan</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Black Ops II" data-genre="acción">
+        <article class="juego-card">
             <button type="button" id="btn-m" class="card-trigger" data-modal="modal-m" aria-haspopup="dialog" aria-controls="modal-m">
                 <div class="card-media" data-fallback="Black Ops II">
                     <img src="img/m.jpg" alt="Portada de Black Ops II" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#22</span>
-                        <span class="card-genre">Acción</span>
-                    </div>
                     <h2 class="card-title">Black Ops II</h2>
                 </div>
             </button>
@@ -834,29 +672,23 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#22 &middot; Acción</p>
                             <h3 id="title-m">Black Ops II</h3>
-                        <p>Entretenido el Gun game para pasar el rato, y agregale tambien que tenia los zombies (Mob Of The Dead)</p>
+                            <p>Entretenido el Gun game para pasar el rato, y agregale tambien que tenia los zombies (Mob Of The Dead)</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Crash of the Titans" data-genre="acción">
+        <article class="juego-card">
             <button type="button" id="btn-n" class="card-trigger" data-modal="modal-n" aria-haspopup="dialog" aria-controls="modal-n">
                 <div class="card-media" data-fallback="Crash of the Titans">
                     <img src="img/n.jpg" alt="Portada de Crash of the Titans" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#23</span>
-                        <span class="card-genre">Acción</span>
-                    </div>
                     <h2 class="card-title">Crash of the Titans</h2>
                 </div>
             </button>
@@ -869,29 +701,23 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#23 &middot; Acción</p>
                             <h3 id="title-n">Crash of the Titans</h3>
-                        <p>Un crash mundo abierto, con bichos que podes usar para pelear, cada bicho tiene su propia mecanica y a veces lo precisas tambien para los desafios que te pone el juego.</p>
+                            <p>Un crash mundo abierto, con bichos que podes usar para pelear, cada bicho tiene su propia mecanica y a veces lo precisas tambien para los desafios que te pone el juego.</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Satisfactory" data-genre="estrategia">
+        <article class="juego-card">
             <button type="button" id="btn-o" class="card-trigger" data-modal="modal-o" aria-haspopup="dialog" aria-controls="modal-o">
                 <div class="card-media" data-fallback="Satisfactory">
                     <img src="img/o.png" alt="Portada de Satisfactory" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#24</span>
-                        <span class="card-genre">Estrategia</span>
-                    </div>
                     <h2 class="card-title">Satisfactory</h2>
                 </div>
             </button>
@@ -904,35 +730,29 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#24 &middot; Estrategia</p>
                             <h3 id="title-o">Satisfactory</h3>
-                        <p>Apareces te dicen que crees fabricas, haces caso y lo haces, comienzas a tener fallas de energia.<br>
-                        Descubres el Carbon como medio de energia automatico, de repente pasaste 20 horas haciendo una mega estacion de maquinas a vapor<br>
-                        Pero no tienes mas deficit de energia,hasta que descubras algo nuevo y repitas este ciclo.<br>
-                        Descubres el Sulfuro, procedes a industrializar toda una zona para crear armas explosivas para matar a los enemigos <br>
-                        Descubres el Petroleo, comienzas a crear fabricas de petroleo como modo de energia<br>
-                        A todo esto no te diste cuenta y solamente piensas en como optimizar y mejorar la eficiencia de todas tus fabricas</p>
-                        <p>Psdt - Pasaste 100 horas creando una mega fabrica para que en menos de 10 minutos de investigacion descubras que se puede optimizar mas</p>
+                            <p>Apareces te dicen que crees fabricas, haces caso y lo haces, comienzas a tener fallas de energia.<br>
+                            Descubres el Carbon como medio de energia automatico, de repente pasaste 20 horas haciendo una mega estacion de maquinas a vapor<br>
+                            Pero no tienes mas deficit de energia,hasta que descubras algo nuevo y repitas este ciclo.<br>
+                            Descubres el Sulfuro, procedes a industrializar toda una zona para crear armas explosivas para matar a los enemigos <br>
+                            Descubres el Petroleo, comienzas a crear fabricas de petroleo como modo de energia<br>
+                            A todo esto no te diste cuenta y solamente piensas en como optimizar y mejorar la eficiencia de todas tus fabricas</p>
+                            <p>Psdt - Pasaste 100 horas creando una mega fabrica para que en menos de 10 minutos de investigacion descubras que se puede optimizar mas</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="ObsCure" data-genre="terror">
+        <article class="juego-card">
             <button type="button" id="btn-obs" class="card-trigger" data-modal="modal-obs" aria-haspopup="dialog" aria-controls="modal-obs">
                 <div class="card-media" data-fallback="ObsCure">
                     <img src="img/obs.png" alt="Portada de ObsCure" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#25</span>
-                        <span class="card-genre">Terror</span>
-                    </div>
                     <h2 class="card-title">ObsCure</h2>
                 </div>
             </button>
@@ -945,29 +765,23 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#25 &middot; Terror</p>
                             <h3 id="title-obs">ObsCure</h3>
-                        <p>Un survival horror entre dos, todo lo que puede tener un survival horror pero ademas no te comes todos los sustos y vos solo te asustas, aca vienen a pasar mal los dos.</p>
+                            <p>Un survival horror entre dos, todo lo que puede tener un survival horror pero ademas no te comes todos los sustos y vos solo te asustas, aca vienen a pasar mal los dos.</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Pathologic 2" data-genre="supervivencia">
+        <article class="juego-card">
             <button type="button" id="btn-pat" class="card-trigger" data-modal="modal-pat" aria-haspopup="dialog" aria-controls="modal-pat">
                 <div class="card-media" data-fallback="Pathologic 2">
                     <img src="img/pathologic%202.png" alt="Portada de Pathologic 2" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#26</span>
-                        <span class="card-genre">Supervivencia</span>
-                    </div>
                     <h2 class="card-title">Pathologic 2</h2>
                 </div>
             </button>
@@ -980,30 +794,24 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#26 &middot; Supervivencia</p>
                             <h3 id="title-pat">Pathologic 2</h3>
-                        <p>Es una experiencia al tener que estar decidiendo segun lo que descubres mientras mueres un par de veces. <br>
-                        El juego te explica desde el primer momento ("No puedes salvar a todos"),a quien vas a salvar?, con quien simpatizas mas?</p>
+                            <p>Es una experiencia al tener que estar decidiendo segun lo que descubres mientras mueres un par de veces. <br>
+                            El juego te explica desde el primer momento ("No puedes salvar a todos"),a quien vas a salvar?, con quien simpatizas mas?</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="The Outlast Trials" data-genre="terror">
+        <article class="juego-card">
             <button type="button" id="btn-trials" class="card-trigger" data-modal="modal-trials" aria-haspopup="dialog" aria-controls="modal-trials">
                 <div class="card-media" data-fallback="The Outlast Trials">
                     <img src="img/trials.png" alt="Portada de The Outlast Trials" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#27</span>
-                        <span class="card-genre">Terror</span>
-                    </div>
                     <h2 class="card-title">The Outlast Trials</h2>
                 </div>
             </button>
@@ -1016,30 +824,24 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#27 &middot; Terror</p>
                             <h3 id="title-trials">The Outlast Trials</h3>
-                        <p>Es un juego raro porque combina el terror con la diversion, al mismo tiempo te podes asustar como no parar de reir.<br>
-                        Se hace mas entretenido con la dificultad en lo mas alto posible, te hace jugar casi siempre en sigilo y complementarte con tus amigos para hacer algo, y otra cosa los sustos nunca faltan</p>
+                            <p>Es un juego raro porque combina el terror con la diversion, al mismo tiempo te podes asustar como no parar de reir.<br>
+                            Se hace mas entretenido con la dificultad en lo mas alto posible, te hace jugar casi siempre en sigilo y complementarte con tus amigos para hacer algo, y otra cosa los sustos nunca faltan</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="The Last of Us" data-genre="historia">
+        <article class="juego-card">
             <button type="button" id="btn-u" class="card-trigger" data-modal="modal-u" aria-haspopup="dialog" aria-controls="modal-u">
                 <div class="card-media" data-fallback="The Last of Us">
                     <img src="img/u.png" alt="Portada de The Last of Us" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#28</span>
-                        <span class="card-genre">Historia</span>
-                    </div>
                     <h2 class="card-title">The Last of Us</h2>
                 </div>
             </button>
@@ -1052,30 +854,24 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#28 &middot; Historia</p>
                             <h3 id="title-u">The Last of Us</h3>
-                        <p>Junto al dos, son juegazos, pero prefiero el uno porque con Joel te sentis mas indefenso a comparacion que del dos.<br>
-                        La escasez de balas, no tener armas ni tampoco cuchillos y estar de frente contra seis chasqueadores es una experiencia complicada y bendita sea que existen los ladrillos</p>
+                            <p>Junto al dos, son juegazos, pero prefiero el uno porque con Joel te sentis mas indefenso a comparacion que del dos.<br>
+                            La escasez de balas, no tener armas ni tampoco cuchillos y estar de frente contra seis chasqueadores es una experiencia complicada y bendita sea que existen los ladrillos</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="God of War II" data-genre="acción">
+        <article class="juego-card">
             <button type="button" id="btn-v" class="card-trigger" data-modal="modal-v" aria-haspopup="dialog" aria-controls="modal-v">
                 <div class="card-media" data-fallback="God of War II">
                     <img src="img/v.png" alt="Portada de God of War II" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#29</span>
-                        <span class="card-genre">Acción</span>
-                    </div>
                     <h2 class="card-title">God of War II</h2>
                 </div>
             </button>
@@ -1088,29 +884,23 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#29 &middot; Acción</p>
                             <h3 id="title-v">God of War II</h3>
-                        <p>Juego del Ps2 mitico, entretenido a monton con los combos y las armas que tenes, las peleas contra los jefes, (Te empomas a Afrodita), y tambien peleas contra Zeus en la primera hora de juego</p>
+                            <p>Juego del Ps2 mitico, entretenido a monton con los combos y las armas que tenes, las peleas contra los jefes, (Te empomas a Afrodita), y tambien peleas contra Zeus en la primera hora de juego</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Dying Light" data-genre="supervivencia">
+        <article class="juego-card">
             <button type="button" id="btn-x" class="card-trigger" data-modal="modal-x" aria-haspopup="dialog" aria-controls="modal-x">
                 <div class="card-media" data-fallback="Dying Light">
                     <img src="img/x.png" alt="Portada de Dying Light" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#30</span>
-                        <span class="card-genre">Supervivencia</span>
-                    </div>
                     <h2 class="card-title">Dying Light</h2>
                 </div>
             </button>
@@ -1123,32 +913,26 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#30 &middot; Supervivencia</p>
                             <h3 id="title-x">Dying Light</h3>
-                        <p>Durante el dia sos Jesus, pegas patadas por todos lados, explotas garrafas, y matas a quien se te cante.<br>
-                        Llega la noche y no hay posibilidad que te animes a salir para hacer lo mismo, la capacidad de los colericos en generarte miedo por estar ahi sin siquiera haberte visto, es increible ,y en el caso de que te esten siguiendo no hay forma de que te de para mirar para atras.<br>
-                        Tenes dos partes en el juego, pre-gancho y post-gancho. Durante la primera parte te especializas en mejorar el parkour y las habilidades de matar<br>
-                        Cuando llegas a conseguir el gancho el juego empieza a ser un desquicio de todas las cosas que podes hacer con las habilidades que descubriste anteriormente</p>
+                            <p>Durante el dia sos Jesus, pegas patadas por todos lados, explotas garrafas, y matas a quien se te cante.<br>
+                            Llega la noche y no hay posibilidad que te animes a salir para hacer lo mismo, la capacidad de los colericos en generarte miedo por estar ahi sin siquiera haberte visto, es increible ,y en el caso de que te esten siguiendo no hay forma de que te de para mirar para atras.<br>
+                            Tenes dos partes en el juego, pre-gancho y post-gancho. Durante la primera parte te especializas en mejorar el parkour y las habilidades de matar<br>
+                            Cuando llegas a conseguir el gancho el juego empieza a ser un desquicio de todas las cosas que podes hacer con las habilidades que descubriste anteriormente</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="NieR: Automata" data-genre="rpg">
+        <article class="juego-card">
             <button type="button" id="btn-y" class="card-trigger" data-modal="modal-y" aria-haspopup="dialog" aria-controls="modal-y">
                 <div class="card-media" data-fallback="NieR: Automata">
                     <img src="img/y.png" alt="Portada de NieR: Automata" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#31</span>
-                        <span class="card-genre">RPG</span>
-                    </div>
                     <h2 class="card-title">NieR: Automata</h2>
                 </div>
             </button>
@@ -1161,34 +945,28 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#31 &middot; RPG</p>
                             <h3 id="title-y">NieR: Automata</h3>
-                        <p>Descubres que cualquier acto que hagas puede terminar como un final, entonces decides guiarte segun que harias tu<br>
-                        Procedes a erradicar una aldea de robots que te ayudaron para descubrir que existe un final haciendo eso <br>
-                        Empiezas a tomas decisiones mas conscientes despues con cada cosa que hagas.</p>
-                        <p>Descubres que existe el Final- E,
-                        no importa perder todo por ayudar a alguien mas <br>
-                        <b>"TE RINDES AQUI?"</b></p>
+                            <p>Descubres que cualquier acto que hagas puede terminar como un final, entonces decides guiarte segun que harias tu<br>
+                            Procedes a erradicar una aldea de robots que te ayudaron para descubrir que existe un final haciendo eso <br>
+                            Empiezas a tomas decisiones mas conscientes despues con cada cosa que hagas.</p>
+                            <p>Descubres que existe el Final- E,
+                            no importa perder todo por ayudar a alguien mas <br>
+                            <b>"TE RINDES AQUI?"</b></p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="The Expanse" data-genre="historia">
+        <article class="juego-card">
             <button type="button" id="btn-z" class="card-trigger" data-modal="modal-z" aria-haspopup="dialog" aria-controls="modal-z">
                 <div class="card-media" data-fallback="The Expanse">
                     <img src="img/z.png" alt="Portada de The Expanse" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#32</span>
-                        <span class="card-genre">Historia</span>
-                    </div>
                     <h2 class="card-title">The Expanse</h2>
                 </div>
             </button>
@@ -1201,30 +979,24 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#32 &middot; Historia</p>
                             <h3 id="title-z">The Expanse</h3>
-                        <p>Es un juego de decisiones pero al estar en el espacio genera mas tension por el miedo a que puede haber ahi afuera.<br>
-                        Aunque parezca un juego de terror, es mucho mas intenso que eso te genera la tension del miedo pero te hace animarte a explorar aunque tengas un cuerpo colgando al lado tuyo</p>
+                            <p>Es un juego de decisiones pero al estar en el espacio genera mas tension por el miedo a que puede haber ahi afuera.<br>
+                            Aunque parezca un juego de terror, es mucho mas intenso que eso te genera la tension del miedo pero te hace animarte a explorar aunque tengas un cuerpo colgando al lado tuyo</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Project Zomboid" data-genre="supervivencia">
+        <article class="juego-card">
             <button type="button" id="btn-zb" class="card-trigger" data-modal="modal-zb" aria-haspopup="dialog" aria-controls="modal-zb">
                 <div class="card-media" data-fallback="Project Zomboid">
                     <img src="img/zomboid.png" alt="Portada de Project Zomboid" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#33</span>
-                        <span class="card-genre">Supervivencia</span>
-                    </div>
                     <h2 class="card-title">Project Zomboid</h2>
                 </div>
             </button>
@@ -1237,34 +1009,28 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#33 &middot; Supervivencia</p>
                             <h3 id="title-zb">Project Zomboid</h3>
-                        <p>No entendes nada, y vas a morir dentro de poco (Mueres)<br>
-                        Empiezas devuelta pero intentas evitar errores que te hicieron morir, (Mueres)<br>
-                        Comprendes que no se trata de solo correr y matar, te empiezas a centrar mas en sobrevivir, lees y te ejercitas
-                        un dia como cualquiera en una exploracion (Mueres)<br>
-                        Lo intentas nuevamente ya sabes todo lo necesario para sobrevivir solamente un error te puede matar<br>
-                        (Moriras)</p>
+                            <p>No entendes nada, y vas a morir dentro de poco (Mueres)<br>
+                            Empiezas devuelta pero intentas evitar errores que te hicieron morir, (Mueres)<br>
+                            Comprendes que no se trata de solo correr y matar, te empiezas a centrar mas en sobrevivir, lees y te ejercitas
+                            un dia como cualquiera en una exploracion (Mueres)<br>
+                            Lo intentas nuevamente ya sabes todo lo necesario para sobrevivir solamente un error te puede matar<br>
+                            (Moriras)</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="ARK: Survival Evolved" data-genre="supervivencia">
+        <article class="juego-card">
             <button type="button" id="btn-ark" class="card-trigger" data-modal="modal-ark" aria-haspopup="dialog" aria-controls="modal-ark">
                 <div class="card-media" data-fallback="ARK: Survival Evolved">
                     <img src="img/ark.png" alt="Portada de ARK: Survival Evolved" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#34</span>
-                        <span class="card-genre">Supervivencia</span>
-                    </div>
                     <h2 class="card-title">ARK: Survival Evolved</h2>
                 </div>
             </button>
@@ -1277,30 +1043,24 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#34 &middot; Supervivencia</p>
                             <h3 id="title-ark">ARK: Survival Evolved</h3>
-                        <p>Es como una droga una vez que empezas y le encontras el sentido a todo.<br>
-                        Es imposible parar, te consume hasta que consigas todos los dinos al 100%</p>
+                            <p>Es como una droga una vez que empezas y le encontras el sentido a todo.<br>
+                            Es imposible parar, te consume hasta que consigas todos los dinos al 100%</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="SOMA" data-genre="terror">
+        <article class="juego-card">
             <button type="button" id="btn-soma" class="card-trigger" data-modal="modal-soma" aria-haspopup="dialog" aria-controls="modal-soma">
                 <div class="card-media" data-fallback="SOMA">
                     <img src="img/Soma.png" alt="Portada de SOMA" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#35</span>
-                        <span class="card-genre">Terror</span>
-                    </div>
                     <h2 class="card-title">SOMA</h2>
                 </div>
             </button>
@@ -1313,31 +1073,25 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#35 &middot; Terror</p>
                             <h3 id="title-soma">SOMA</h3>
-                        <p>Es uno de esos terrores que te hacen cuestionarte que estas haciendo, casi no tiene sustos pero te deja en tension <br>
-                        Te deja cuestionandote (El que pasaria)<br>
-                        </p>
+                            <p>Es uno de esos terrores que te hacen cuestionarte que estas haciendo, casi no tiene sustos pero te deja en tension <br>
+                            Te deja cuestionandote (El que pasaria)<br>
+                            </p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <article class="juego-card" data-title="Rayman Origins" data-genre="acción">
+        <article class="juego-card">
             <button type="button" id="btn-ray" class="card-trigger" data-modal="modal-ray" aria-haspopup="dialog" aria-controls="modal-ray">
                 <div class="card-media" data-fallback="Rayman Origins">
                     <img src="img/rayman.png" alt="Portada de Rayman Origins" loading="lazy">
                 </div>
                 <div class="card-meta">
-                    <div class="card-row">
-                        <span class="card-index">#36</span>
-                        <span class="card-genre">Acción</span>
-                    </div>
                     <h2 class="card-title">Rayman Origins</h2>
                 </div>
             </button>
@@ -1350,28 +1104,18 @@
                     </div>
                     <div class="modal-body">
                         <div>
-                            <p class="modal-eyebrow">#36 &middot; Acción</p>
                             <h3 id="title-ray">Rayman Origins</h3>
-                        <p>Es bueno para pasar el rato, mecanica por niveles, correr como boludo para delante y que cada vez haya mas dificultad en los niveles</p>
+                            <p>Es bueno para pasar el rato, mecanica por niveles, correr como boludo para delante y que cada vez haya mas dificultad en los niveles</p>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="modal-nav-btn" data-nav="prev">&larr; Anterior</button>
-                            <span class="modal-hint">Esc para cerrar &middot; &larr; / &rarr;</span>
                             <button type="button" class="modal-nav-btn" data-nav="next">Siguiente &rarr;</button>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
-        <div id="empty-state" class="empty-state" hidden>
-            <p>No se encontraron juegos con ese filtro. Prueba con otra búsqueda o vuelve a «Todos».</p>
-        </div>
     </main>
-
-    <footer class="site-footer">
-        <span>Game Recommendations &middot; Archivo personal</span>
-        <span>36 reseñas en total</span>
-    </footer>
 
     <script src="main.js"></script>
 </body>
